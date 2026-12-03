@@ -4,11 +4,13 @@
 
 ![](https://github.com/Ry3n-Huang/Ry3n-Huang/blob/output/github-contribution-grid-snake.svg)
 
+<!--
 ![Visitor Count](https://profile-counter.glitch.me/Ry3n-Huang/count.svg)
 
 
 
 [![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Ry3n-Huang)](https://github.com/ashutosh00710/github-readme-activity-graph)
+-->
 
 <!--
 **Ry3n-Huang/Ry3n-Huang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
